@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# AWS / SAM / CDK artifacts
+.aws-sam/
+cdk.out/
+*.zip
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
